@@ -1,1 +1,1 @@
-# ClickandRent
+# Click&Rent
